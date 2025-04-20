@@ -39,22 +39,32 @@ To follow this tutorial, you’ll need an official Ledger device. Make sure that
 
 Loopring (LRC) is an ERC-20 token, which means it ‘runs’ on the Ethereum Network. Any ERC-20 token must be sent to an Ethereum address. We are now going to copy our Ledger’s Ethereum Address to withdraw our Loopring (LRC) crypto to it.
 
-
-
 Before we start, make sure you have your Ledger device connected to your computer’s USB port and unlocked.
 
 Open Ledger Live and Click ‘Accounts’:
+
+![3-33-768x366](https://github.com/user-attachments/assets/d278a73d-0da8-4327-8c73-90e81156e9ba)
 
 In my case, I already have an Ethereum account created on Ledger Live. If you don’t have one yet, make sure you install the Ethereum app and click ‘Add Account,’ select Ethereum, and confirm it on your Ledger.
 
 Select your Ethereum Account and click ‘Receive’:
 
+![4-27](https://github.com/user-attachments/assets/2e7d669e-6232-4d13-b51e-c89992ec15e4)
+
 Click ‘Continue’:
+
+![5-26](https://github.com/user-attachments/assets/5fe931bb-694c-4fb0-a611-b373fba5be77)
 
 Now it will ask your permission to open the Ethereum App on your Ledger:
 
+![6-26](https://github.com/user-attachments/assets/bb11b252-7508-43da-aaec-defb428ca0f9)
+
 Just double click on your Ledger:
 
+![7-4](https://github.com/user-attachments/assets/ded88919-f0d8-410e-b965-118184188c4b)
+
 The address will now appear on your screen. Click this button to copy the address:
+
+![8-26](https://github.com/user-attachments/assets/2a3cbeee-02af-45db-9bdf-6f9c4d9375f2)
 
 This is your Ledger’s Ethereum address. You can send ETH or any ERC-20 token to this address (this includes Loopring (LRC) tokens), and your Ledger’s hardware wallet will safely protect it.
